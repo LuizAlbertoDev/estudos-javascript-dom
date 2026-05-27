@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Consumindo APIs com Async/Await</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #f7f9fa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+        }
+        button {
+            background-color: #6366f1;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            margin-top: 20px;
+        }
+        button:hover {
+            background-color: #4f46e5;
+        }
+        p {
+            font-style: italic;
+            color: #4b5563;
+            font-size: 1.15rem;
+            line-height: 1.6;
+            min-height: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Conselho do Dia 🔮</h1>
+        
+        <!-- Onde o conselho será exibido -->
+        <p id="conselho-texto">Clique no botão para carregar um conselho...</p>
+        
+        <button id="botao-conselho">Novo Conselho</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
