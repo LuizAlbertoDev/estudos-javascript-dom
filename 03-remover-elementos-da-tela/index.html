@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Removendo Elementos da Tela</title>
+    <style>
+        li {
+            padding: 8px;
+            margin: 4px 0;
+            background-color: #f0f0f0;
+            cursor: pointer;
+            border-radius: 4px;
+            width: fit-content;
+        }
+        li:hover {
+            background-color: #ffebeb;
+            color: red;
+            text-decoration: line-through;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Lista de Tarefas (Clique no item para remover)</h1>
+
+    <input type="text" id="tarefa-input" placeholder="Digite uma tarefa...">
+    <button id="add-botao">Adicionar</button>
+
+    <ul id="lista-tarefas"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
